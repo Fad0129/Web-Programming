@@ -1,0 +1,156 @@
+@charset "utf-8";
+* {
+	font-family: ts금귤정과;
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+ul,
+ol {
+	list-style: none;
+}
+a {
+	text-decoration: none;
+}
+body {
+	background-image: linear-gradient(
+		to right,
+		rgb(94, 0, 6),
+		rgb(94, 0, 6),
+		rgb(155, 15, 6),
+		rgb(213, 62, 15),
+		rgb(155, 15, 6),
+		rgb(94, 0, 6),
+		rgb(94, 0, 6)
+	);
+}
+h1 {
+	text-align: center;
+	color: #666;
+}
+section {
+	width: 500px;
+	padding: 15px;
+	background-color: rgb(238, 217, 185);
+	margin: 30px auto;
+	box-shadow: 10px 10px 40px rgb(155, 15, 6);
+	border-radius: 10px;
+}
+section nav.menu {
+	width: 100%;
+}
+section nav.menu::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+section nav.menu a {
+	font-size: 20px;
+	color: #666;
+}
+section nav.menu a:nth-of-type(1) {
+	float: left;
+}
+section nav.menu a:nth-of-type(2) {
+	float: right;
+	padding-left: 20px;
+}
+section nav.menu a:nth-of-type(3) {
+	float: right;
+}
+input{
+	opacity: 65%;
+	border-color: #666;
+	border-radius: 5px;
+}
+#id {
+	padding: 3px;
+	position: relative;
+	width: 190px;
+	height: 30px;
+}
+#1 {
+	border-radius: 4px;
+	padding: 3px;
+	background-color: #ffffff;
+	border-color: #dadada;
+	box-shadow: 2px 1px 2px;
+}
+a {
+	text-decoration: none;
+	color: #666;
+}
+#ID {
+	text-align: left;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#PASSWORD {
+	text-align: left;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#NAME {
+	text-align: left;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#password {
+	padding: 3px;
+	position: relative;
+	width: 190px;
+	height: 30px;
+}
+#name {
+	padding: 3px;
+	position: relative;
+	width: 190px;
+	height: 30px;
+}
+#2 {
+	border-radius: 4px;
+	padding: 3px;
+	background-color: #ffffff;
+	border-color: #dadada;
+	box-shadow: 2px 1px 2px;
+}
+#3 {
+	border-radius: 4px;
+	padding: 3px;
+	background-color: #ffffff;
+	border-color: #dadada;
+	box-shadow: 2px 1px 2px;
+}
+#EMAIL {
+	text-align: left;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#email {
+	padding: 3px;
+	position: relative;
+	width: 190px;
+	height: 30px;
+}
+#site {
+	width: 407px;
+	padding: 70px;
+  padding-top: 45px;
+  padding-bottom: 45px;
+	color: #666;
+	line-height: 45px;
+  margin-top: 60px;
+}
+.checkbox {
+	width: 100%;
+}
+input[type="radio"] {
+	width: 20px;
+	height: 20px;
+}
+input#male {
+	float: left;
+}
+input#female {
+	float: right;
+}
